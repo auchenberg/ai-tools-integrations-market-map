@@ -710,6 +710,14 @@
               "zoom": "140"
             },
             {
+              "name": "Scalekit",
+              "description": "Agent integration platform: connects AI agents to 1,100+ apps and 55,000+ tools through one MCP endpoint, runs each tool call with the end user's own connected account, scopes the tools each agent can see, and logs every call.",
+              "logo": "/images/scalekit.svg",
+              "link": "https://www.scalekit.com/",
+              "github": "https://github.com/scalekit-inc",
+              "x": "@scalekitinc"
+            },
+            {
               "name": "Toolhouse",
               "description": "Toolhouse provides a cloud infrastructure platform and universal SDK that enables developers to equip LLMs with actions and knowledge through a Tool Store, offering pre-built optimized functions, low-latency execution, and cross-LLM compatibility with just three lines of code.",
               "logo": "/images/toolhouse.svg",
