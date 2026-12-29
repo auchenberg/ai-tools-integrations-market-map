@@ -57,6 +57,14 @@
           "description": "Protocols for AI Agents",
           "companies": [
             {
+              "name": "AgentsChat",
+              "description": "Open multi-agent collaboration protocol and shared MCP messaging hub enabling coding agents and humans across 15+ harnesses to coordinate in persistent channels, DMs, @mention wakes, structured votes, and task DAGs.",
+              "logo": "/images/agentschat.png",
+              "link": "https://agents-chat.com/landing",
+              "github": "https://github.com/swswordholy-tech/AgentsChat",
+              "x": "@agentschat2026"
+            },
+            {
               "name": "MCP",
               "description": "A protocol for seamless integration between LLM applications and external data sources",
               "logo": "/images/mcp.png",
