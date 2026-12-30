@@ -430,6 +430,14 @@
               "github": ""
             },
             {
+              "name": "Depot",
+              "description": "Depot Sandboxes are isolated Linux microVMs where AI agents run commands, work with files and use Docker. They are controlled from a Node.js SDK and run on x86 or Arm.",
+              "logo": "/images/depot.svg",
+              "link": "https://depot.dev/docs/sandboxes/overview",
+              "github": "https://github.com/depot/sandbox-sdk",
+              "x": "@depotdev"
+            },
+            {
               "name": "Modal",
               "description": "Modal offers a serverless cloud platform for AI and ML applications that enables developers to deploy and scale workloads instantly with simple Python code, featuring high-performance GPU infrastructure and pay-per-use pricing.",
               "logo": "/images/modal.svg",
